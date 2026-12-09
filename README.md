@@ -103,15 +103,13 @@ No. It only checks that a real person is present. Matching is a separate call, `
 
 ## Other Veristack examples
 
-- [Face recognition (JavaScript)](https://github.com/veristack-ai/face-recognition-api-javascript)
-- [Face recognition (Python)](https://github.com/veristack-ai/face-recognition-api-python)
-- [Face liveness (JavaScript)](https://github.com/veristack-ai/face-liveness-api-javascript)
-- [ID document verification (JavaScript)](https://github.com/veristack-ai/id-document-verification-api-javascript)
-- [ID document verification (Python)](https://github.com/veristack-ai/id-document-verification-api-python)
-- [Document liveness (JavaScript)](https://github.com/veristack-ai/document-liveness-api-javascript)
-- [Document liveness (Python)](https://github.com/veristack-ai/document-liveness-api-python)
-- [Synthetic test documents (JavaScript)](https://github.com/veristack-ai/synthetic-test-documents-api-javascript)
-- [Synthetic test documents (Python)](https://github.com/veristack-ai/synthetic-test-documents-api-python)
+| API | JavaScript | Python | Go | Ruby |
+|---|---|---|---|---|
+| Face recognition | [JavaScript](https://github.com/veristack-ai/face-recognition-api-javascript) | [Python](https://github.com/veristack-ai/face-recognition-api-python) | [Go](https://github.com/veristack-ai/face-recognition-api-go) | [Ruby](https://github.com/veristack-ai/face-recognition-api-ruby) |
+| Face liveness | [JavaScript](https://github.com/veristack-ai/face-liveness-api-javascript) | **this repo** | [Go](https://github.com/veristack-ai/face-liveness-api-go) | [Ruby](https://github.com/veristack-ai/face-liveness-api-ruby) |
+| ID document verification | [JavaScript](https://github.com/veristack-ai/id-document-verification-api-javascript) | [Python](https://github.com/veristack-ai/id-document-verification-api-python) | [Go](https://github.com/veristack-ai/id-document-verification-api-go) | [Ruby](https://github.com/veristack-ai/id-document-verification-api-ruby) |
+| Document liveness | [JavaScript](https://github.com/veristack-ai/document-liveness-api-javascript) | [Python](https://github.com/veristack-ai/document-liveness-api-python) | [Go](https://github.com/veristack-ai/document-liveness-api-go) | [Ruby](https://github.com/veristack-ai/document-liveness-api-ruby) |
+| Synthetic test documents | [JavaScript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript) | [Python](https://github.com/veristack-ai/synthetic-test-documents-api-python) | [Go](https://github.com/veristack-ai/synthetic-test-documents-api-go) | [Ruby](https://github.com/veristack-ai/synthetic-test-documents-api-ruby) |
 
 ## About Veristack
 
