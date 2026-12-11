@@ -18,8 +18,8 @@ classifiers = [
 [project.urls]
 Homepage = "https://veristack.id/apis/face-liveness"
 Documentation = "https://veristack.id/docs"
-Repository = "https://github.com/veristack-ai/face-liveness-api-python"
-Issues = "https://github.com/veristack-ai/face-liveness-api-python/issues"
+Repository = "https://github.com/veristack-id/face-liveness-api-python"
+Issues = "https://github.com/veristack-id/face-liveness-api-python/issues"
 
 [build-system]
 requires = ["setuptools>=61"]
