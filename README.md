@@ -1,12 +1,11 @@
 # Face liveness detection API client for Python: stop photo, screen replay and mask spoofs in selfies
 
+[![CI](https://github.com/veristack-id/face-liveness-api-python/actions/workflows/ci.yml/badge.svg)](https://github.com/veristack-id/face-liveness-api-python/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
 [![API docs](https://img.shields.io/badge/docs-veristack.id-155737)](https://veristack.id/docs?utm_source=github&utm_medium=readme&utm_campaign=face-liveness-api-python&utm_content=badge#face-liveness)
 
 [![Sign in with GitHub to get a free API key](https://img.shields.io/badge/Free%20API%20key-Sign%20in%20with%20GitHub%20%E2%86%92-155737?style=for-the-badge&logo=github&logoColor=white)](https://veristack.id/api/v1/auth/github?source=gh-facelive-py&next=/account)
-
-**New to Veristack?** [Sign in with GitHub](https://veristack.id/api/v1/auth/github?source=gh-facelive-py&next=/account) and your API key and free starting balance are ready in your account.
 
 Python 3.9+ client and runnable scripts for the [Veristack face liveness API](https://veristack.id/apis/face-liveness?utm_source=github&utm_medium=readme&utm_campaign=face-liveness-api-python&utm_content=intro), built on `requests`. Call `check_liveness()` with a selfie to tell a live, physically present person from a printed photo, a screen replay or a mask, and use the capture report to ask for a retake instead of turning away a genuine person with a poor photo. A local browser demo is included.
 
@@ -46,7 +45,7 @@ python examples/base64_input.py selfie.jpg     # same call, image sent as base64
 
 ## Browser demo
 
-The demo runs with your own key. If you do not have one yet, you can [get a free API key by signing in with GitHub](https://veristack.id/api/v1/auth/github?source=gh-facelive-py&next=/account).
+The demo runs with your own API key, read from `.env`.
 
 ```bash
 python web/server.py       # http://localhost:3043
